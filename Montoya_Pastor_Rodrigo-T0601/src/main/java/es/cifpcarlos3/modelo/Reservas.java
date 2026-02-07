@@ -1,4 +1,4 @@
-package es.cifpcarlos3;
+package es.cifpcarlos3.modelo;
 
 import java.time.LocalDate;
 
